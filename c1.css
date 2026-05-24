@@ -1,0 +1,332 @@
+*{  
+      text-decoration: none;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+#header{
+     position:fixed;
+    top: 0px;
+    z-index:2
+}
+html{
+    scroll-behavior:smooth;
+}
+#a0{
+    scroll-margin-top:100px;
+}
+#a1{
+    scroll-margin-top:170px;
+}
+#a2{
+    scroll-margin-top:190px;
+}
+#a3{
+    scroll-margin-top:160px;
+}
+#a4{
+   scroll-margin-top:160px;
+}
+#a5{
+    scroll-margin-top:160px;
+}
+body{
+    background-color: #551212;
+}
+
+.logo{
+    margin-left: 5vw;
+    width: 125px;
+}
+nav{
+    width: 100%;
+    height: 9vw;
+    background :linear-gradient(to right, #622b2b,#ff0000);
+    
+}
+.s1{
+    max-width: 90vw;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+a{
+    color: #000000;
+    margin-left: 2vw;
+     font-size: 18px;
+}
+ /* ส่วนหัวกับโลโก้ */
+
+ /* หน้าแรก */
+.z1{
+   background :linear-gradient(to right, #942d2d,#de3636);
+   width: 90vw;
+   height: 45vw;
+   margin: 0 auto;
+   margin-top: 20px;
+   padding-top : 80px;
+}
+.b1{
+    color: #00fcc1;
+    font-size: 100px;
+    margin-left: 11vw;
+    padding-top: 13%;
+    position: absolute;
+}
+.c2{
+    color: #2bff00;
+     font-size: 50px;
+    margin-left: 12vw;
+    padding-top: 25%;
+    position: absolute;
+}
+.c3{
+    color: #ff00b7;
+     font-size: 15px;
+    margin-left: 4vw;
+    margin-top: 35%;
+    position: absolute;
+}
+.img{
+    width: 500px;
+    margin-left: 50vw;
+    margin-bottom: 100%; 
+    position: absolute;
+    z-index:1;
+    margin-top: 5%;
+}
+.img1{
+     width: 200px;
+     margin-left: 35vw;
+     margin-top: 6%;
+}
+/* ประวัติส่วนตัว  */
+.a4{
+    background :linear-gradient(to right, #942d2d,#de3636);
+    width: 90vw;
+    height: 42vw;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+.a7{
+    font-size: 60px;
+    padding-top : 80px;
+    text-align: center;
+    color: #00fbff;
+}
+.font{
+     margin-top: 80px;
+     line-height: 5px;
+     margin-left: 15%;
+     color: #ffffff;
+}
+/* ประวัติการศึกษา  */
+.x1{
+    background :linear-gradient(to right, #942d2d,#de3636);
+   width: 90vw;
+   height: 48vw;
+   margin: 0 auto;
+   margin-top: 20px;
+   padding-top : 80px;
+}
+.q2{
+    font-size: 60px;
+    padding-top : -50px;
+    text-align: center;
+    color: #00fbff;
+}
+.fo{
+    font-size: 35px;
+    padding-top : 9%;
+    margin-left: 15%;
+}
+.fo1{
+    font-size: 35px;
+    margin-left: 15%;
+}
+.fo2{
+    font-size: 35px;
+    padding-top : 13%;
+    margin-left: 15%;
+}
+.fo3{
+    font-size: 35px;
+    margin-left: 15%;
+}
+.img2{
+    width: 15%;
+    border-radius: 50%;
+    margin-left: 60%;
+    position: absolute;
+    margin-top: 2.5%;
+}
+.img3{
+    width: 15%;
+    border-radius: 50%;
+    margin-left: 60%;
+    position: absolute;
+    margin-top: 20%;
+}
+/* ประสบการณ์ทำงาน  */
+.d1{
+   background :linear-gradient(to right, #942d2d,#de3636);
+   width: 90vw;
+   height: 50vw;
+   margin: 0 auto;
+   margin-top: 20px;
+   padding-top : 80px;
+   justify-content: space-between;
+   
+}
+.d2{
+    font-size: 60px;
+    padding-top : -50px;
+    text-align: center;
+    color: #00fbff;
+}
+.img4{
+    margin-top: 30px;
+    width: 13%;
+    position: absolute;
+    border-radius: 15%;
+    margin-left: 25%;
+}
+.img5{
+     margin-top: 30px;
+    width: 13%;
+    position: absolute;
+    border-radius: 50%;
+    margin-left: 55%;
+}
+.ff1{
+    font-size: 20px;
+    margin-left: 22%;
+    margin-top: 16%;
+    position: absolute;
+}
+.ff2{
+    font-size: 20px;
+    margin-left: 53%;
+    margin-top: 16%;
+    position: absolute;
+}
+.d4{
+    font-size: 15px;
+    margin-top: 23%;
+    margin-left: 10%;
+   
+}
+.q999{
+    color: #ffffff;
+}
+.a99{
+    color: #01ffb3;
+}
+.d5{
+    margin-top: 5vw;
+}
+/* เป้าหมายในอนาคต  */
+.r1{
+    background :linear-gradient(to right, #942d2d,#de3636);
+   width: 90vw;
+   height: 50vw;
+   margin: 0 auto;
+   margin-top: 20px;
+   padding-top : 80px;
+   justify-content: space-between;
+}
+.r2{
+    font-size: 60px;
+    padding-top : -50px;
+    text-align: center;
+    color: #00fbff;
+}
+.imgr2{
+    width: 35%;
+    margin-left: 32%;
+    margin-top: 2%;
+}
+.r33{
+    margin-left: 22%;
+    margin-top: 2%;
+    color: #ffffff;
+}
+/* ความสามารถพิเศษ  */
+.w7{
+     background :linear-gradient(to right, #942d2d,#de3636);
+   width: 90vw;
+   height: 50vw;
+   margin: 0 auto;
+   margin-top: 20px;
+   padding-top : 80px;
+   justify-content: space-between;
+}
+.w1{
+    font-size: 60px;
+    padding-top : -50px;
+    text-align: center;
+    color: #00fbff;
+}
+.g1{
+    width: 40%;
+    margin-left: 30.1%;
+    margin-top: 3%;
+}
+.w2{
+    font-size: 35px;
+    margin-left: 30%;
+    color: #ffffff;
+    margin-bottom: 3vw;
+}
+.w3{
+    margin-top: 10px;
+     font-size: 35px;
+    margin-left: 15%;
+    color: #ffffff;
+}
+/* ส่วนปิดท้าย  */
+.n1{
+    background :linear-gradient(to right, #e66b6b,#c71212);
+   height: 20vw;
+   margin: 0 auto;
+   margin-top: 20px;
+   padding-top : 20px;
+   justify-content: space-between;
+}
+.e1{
+    margin-left: 10%;
+}
+.gg1{
+    width: 5%;
+    margin-left: 20%;
+    position: absolute;
+}
+.gg11{
+    margin-left: 30%;
+}
+.gg2{
+     width: 4.5%;
+     margin-top: 2%;
+     margin-left: 22.2%;
+    position: absolute;
+    border-radius: 50%;
+}
+.gg22{
+    margin-left: 30%;
+    position: absolute;
+    margin-top: 2.8%;
+}
+.gg3{
+     width: 5.5%;
+     margin-top: 7%;
+     margin-left: 21.7%;
+    position: absolute;
+    border-radius: 50%;
+}
+.gg33{
+    margin-left: 30%;
+    position: absolute;
+    margin-top: 8%;
+}
